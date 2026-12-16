@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FLEXILOAD.BD — Payments Made Simple</title>
+  <title>FLEXILOAD.BD — Bangladesh & Malaysia Recharge API</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -39,12 +39,12 @@
       font-family: "Plus Jakarta Sans", sans-serif;
     }
 
-    /* Main Container with Subtle Photo Background */
+    /* Main Container with Clearer Photo Background */
     .page-shell {
       position: relative;
       max-width: 520px;
       margin: 0 auto;
-      background: rgba(255, 255, 255, 0.84);
+      background: rgba(255, 255, 255, 0.68);
       min-height: 100vh;
       box-shadow: 0 10px 40px rgba(15, 23, 42, 0.08);
       display: flex;
@@ -53,7 +53,7 @@
       isolation: isolate;
     }
 
-    /* Background Photo Layer */
+    /* Background Photo Layer — Increased Visibility */
     .page-shell::before {
       content: "";
       position: fixed;
@@ -65,15 +65,15 @@
       height: 100vh;
       background-image: url("63669.jpg");
       background-size: cover;
-      background-position: center 18%;
+      background-position: center 14%;
       background-repeat: no-repeat;
-      opacity: 0.13;
-      filter: contrast(1.05) saturate(1.05);
+      opacity: 0.26;
+      filter: contrast(1.06) saturate(1.06);
       z-index: -2;
       pointer-events: none;
     }
 
-    /* Soft Gradient Overlay so text & logos pop cleanly */
+    /* Light Overlay so foreground stays readable */
     .page-shell::after {
       content: "";
       position: fixed;
@@ -85,9 +85,9 @@
       height: 100vh;
       background: linear-gradient(
         180deg,
-        rgba(255, 255, 255, 0.72) 0%,
-        rgba(253, 251, 250, 0.55) 45%,
-        rgba(255, 255, 255, 0.88) 100%
+        rgba(255, 255, 255, 0.56) 0%,
+        rgba(253, 251, 250, 0.42) 50%,
+        rgba(255, 255, 255, 0.72) 100%
       );
       z-index: -1;
       pointer-events: none;
@@ -113,7 +113,6 @@
       gap: 12px;
     }
 
-    /* Profile Photo Avatar in Header */
     .brand-avatar {
       width: 48px;
       height: 48px;
@@ -192,11 +191,99 @@
     /* Hero Tagline */
     .hero-tagline {
       text-align: center;
-      padding: 18px 20px 6px;
+      padding: 16px 20px 6px;
       font-size: 1.05rem;
       font-weight: 600;
-      color: #1e293b;
+      color: #0f172a;
       line-height: 1.45;
+      text-shadow: 0 1px 8px rgba(255, 255, 255, 0.9);
+    }
+
+    /* BD & Malaysia API Highlight Banner */
+    .api-banner {
+      margin: 8px 16px 6px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: linear-gradient(120deg, rgba(15, 23, 42, 0.94), rgba(30, 41, 59, 0.92));
+      color: #ffffff;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+    }
+
+    .api-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .api-badge {
+      background: #fbbf24;
+      color: #0f172a;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+
+    .api-countries {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #38bdf8;
+      letter-spacing: 0.4px;
+    }
+
+    .api-banner h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .api-banner p {
+      font-size: 0.88rem;
+      color: #e2e8f0;
+      line-height: 1.45;
+    }
+
+    .api-cta-row {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .api-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .api-tag {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f8fafc;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .api-btn {
+      background: #22c55e;
+      color: #052e16;
+      border: none;
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
     }
 
     /* CTA Buttons */
@@ -204,7 +291,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      padding: 12px 16px 8px;
+      padding: 10px 16px 8px;
     }
 
     .btn-app {
@@ -230,7 +317,7 @@
     }
 
     .btn-wa {
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.94);
       color: #0f172a;
       border: 1px solid var(--border-soft);
       border-radius: 14px;
@@ -253,7 +340,7 @@
       align-items: center;
       justify-content: center;
       gap: 14px;
-      padding: 16px 16px 8px;
+      padding: 14px 16px 8px;
       flex-wrap: wrap;
     }
 
@@ -287,8 +374,8 @@
 
     .trust-text p {
       font-size: 0.92rem;
-      color: #475569;
-      font-weight: 500;
+      color: #334155;
+      font-weight: 600;
     }
 
     /* Continuous Rotating Orbital Hub */
@@ -297,7 +384,7 @@
       width: 100%;
       max-width: 420px;
       height: 420px;
-      margin: 6px auto 12px;
+      margin: 4px auto 10px;
       display: grid;
       place-items: center;
     }
@@ -310,7 +397,6 @@
       border: 1.5px solid rgba(236, 72, 153, 0.28);
     }
 
-    /* Rotating Track */
     .orbit-spinner {
       position: absolute;
       width: 370px;
@@ -339,7 +425,7 @@
       width: 215px;
       height: 215px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.96);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(6px);
       box-shadow:
         0 0 0 10px rgba(244, 114, 182, 0.16),
@@ -387,7 +473,6 @@
       margin-top: 4px;
     }
 
-    /* Individual Orbit Nodes */
     .orbit-slot {
       position: absolute;
       top: 50%;
@@ -402,7 +487,7 @@
       width: 68px;
       height: 68px;
       border-radius: 50%;
-      background: #ffffff;
+      background: rgba(255, 255, 255, 0.96);
       border: 1px solid #f1f5f9;
       box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1);
       display: flex;
@@ -418,7 +503,6 @@
       animation-play-state: paused;
     }
 
-    /* Brand Styles */
     .logo-bl { color: #f37021; font-weight: 800; font-size: 0.72rem; display: flex; align-items: center; gap: 2px; }
     .logo-tt { color: #54b848; font-weight: 800; font-size: 0.78rem; display: flex; align-items: center; gap: 2px; }
     .logo-bkash { color: #e2136e; font-weight: 800; font-size: 0.84rem; display: flex; align-items: center; gap: 2px; }
@@ -428,7 +512,7 @@
     .logo-robi { color: #e11d48; font-weight: 800; font-size: 1rem; display: flex; align-items: center; gap: 2px; }
     .logo-cirkle { color: #d71920; font-weight: 800; font-size: 0.88rem; display: flex; align-items: center; gap: 2px; }
 
-    /* Verified Admin / Support Strip */
+    /* Verified Support Card */
     .admin-card {
       margin: 0 16px 14px;
       padding: 10px 14px;
@@ -484,7 +568,7 @@
 
     /* Popular Services Footer Grid */
     .popular-box {
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(8px);
       border-top: 1px solid #f1f5f9;
       padding: 18px 14px 28px;
@@ -524,7 +608,7 @@
       transform: translateY(-2px);
     }
 
-    /* Quick Order Modal */
+    /* Quick Order / API Modal */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -610,7 +694,7 @@
         <img src="63669.jpg" alt="FLEXILOAD.BD" class="brand-avatar" />
         <div>
           <div class="brand-title en">FLEXILOAD.BD</div>
-          <div class="brand-sub en">PAYMENTS MADE SIMPLE</div>
+          <div class="brand-sub en">BD & MALAYSIA RECHARGE API</div>
         </div>
       </div>
       <button class="menu-btn" aria-label="মেনু" onclick="toggleMenu()">
@@ -625,6 +709,7 @@
     <!-- Collapsible Menu -->
     <nav id="mobileDrawer" class="drawer">
       <a href="#" onclick="openOrder('মোবাইল রিচার্জ'); toggleMenu();">ইনস্ট্যান্ট রিচার্জ</a>
+      <a href="#" onclick="openOrder('BANGLADESH & MALAYSIA Recharge API Access'); toggleMenu();">Recharge API Access</a>
       <a href="#popularServices" onclick="toggleMenu();">জনপ্রিয় সেবা</a>
       <a href="https://play.google.com/store" target="_blank">অ্যাপ ডাউনলোড</a>
       <a href="https://wa.me/8801700000000" target="_blank">WhatsApp সাপোর্ট</a>
@@ -634,6 +719,28 @@
     <p class="hero-tagline">
       বাংলাদেশে বা প্রবাসে—মোবাইল রিচার্জ, বিকাশ, নগদ ও রকেট সেবায় আমরা আছি পাশে।
     </p>
+
+    <!-- BD & Malaysia Recharge API Access Section -->
+    <section class="api-banner" aria-label="Bangladesh and Malaysia Recharge API Access">
+      <div class="api-top-row">
+        <span class="api-badge en">RECHARGE API ACCESS</span>
+        <span class="api-countries en">BANGLADESH • MALAYSIA</span>
+      </div>
+      <h3 class="en">Bangladesh & Malaysia Recharge API</h3>
+      <p>
+        আপনার ওয়েবসাইট, অ্যাপ বা রিসেলার প্যানেলের জন্য <strong>বাংলাদেশ ও মালয়েশিয়া</strong> মোবাইল রিচার্জ ও টপ-আপ <strong>API Access</strong> দেওয়া হয়—২৪/৭ অটোমেটেড ও ফাস্ট ডেলিভারি।
+      </p>
+      <div class="api-cta-row">
+        <div class="api-tags en">
+          <span class="api-tag">BD Top-Up API</span>
+          <span class="api-tag">MY Reload API</span>
+          <span class="api-tag">Instant Webhook</span>
+        </div>
+        <button type="button" class="api-btn en" onclick="openOrder('BD & Malaysia Recharge API Access')">
+          Get API
+        </button>
+      </div>
+    </section>
 
     <!-- Primary Action Buttons -->
     <div class="cta-row">
@@ -672,9 +779,7 @@
     <section class="orbit-section" aria-label="সেবা ও অপারেটর">
       <div class="orbit-ring"></div>
 
-      <!-- Rotating Orbit Container -->
       <div class="orbit-spinner">
-        <!-- Banglalink -->
         <div class="orbit-slot" style="--angle: -90deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Banglalink')">
             <span class="logo-bl en">
@@ -684,7 +789,6 @@
           </button>
         </div>
 
-        <!-- Teletalk -->
         <div class="orbit-slot" style="--angle: -45deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Teletalk')">
             <span class="logo-tt">
@@ -694,7 +798,6 @@
           </button>
         </div>
 
-        <!-- bKash -->
         <div class="orbit-slot" style="--angle: 0deg;">
           <button type="button" class="orbit-node" onclick="openOrder('bKash')">
             <span class="logo-bkash en">
@@ -704,7 +807,6 @@
           </button>
         </div>
 
-        <!-- Nagad -->
         <div class="orbit-slot" style="--angle: 45deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Nagad')">
             <span class="logo-nagad">
@@ -714,7 +816,6 @@
           </button>
         </div>
 
-        <!-- Rocket -->
         <div class="orbit-slot" style="--angle: 90deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Rocket')">
             <span class="logo-rocket">
@@ -724,7 +825,6 @@
           </button>
         </div>
 
-        <!-- Grameenphone -->
         <div class="orbit-slot" style="--angle: 135deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Grameenphone')">
             <span class="logo-gp en">
@@ -734,7 +834,6 @@
           </button>
         </div>
 
-        <!-- Robi -->
         <div class="orbit-slot" style="--angle: 180deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Robi')">
             <span class="logo-robi en">
@@ -744,7 +843,6 @@
           </button>
         </div>
 
-        <!-- Cirkle -->
         <div class="orbit-slot" style="--angle: 225deg;">
           <button type="button" class="orbit-node" onclick="openOrder('Cirkle')">
             <span class="logo-cirkle en">
@@ -775,10 +873,10 @@
         <img src="63669.jpg" alt="Support Desk" />
         <div>
           <h4>FLEXILOAD.BD সাপোর্ট ডেস্ক</h4>
-          <p>সরাসরি এডমিন তত্ত্বাবধানে দ্রুত ডেলিভারি</p>
+          <p>BD & Malaysia Recharge API ও দ্রুত ডেলিভারি</p>
         </div>
       </div>
-      <span class="verified-pill">✓ Verified</span>
+ pan class="verified-pill">✓ Verified</span>
     </div>
 
     <!-- Popular Services Footer Grid -->
@@ -822,22 +920,22 @@
     </section>
   </div>
 
-  <!-- Quick Order Modal -->
+  <!-- Quick Order / API Modal -->
   <div id="orderModal" class="modal-backdrop">
     <div class="modal-card">
       <h3 id="modalTitle">কুইক অর্ডার</h3>
       <form onsubmit="submitToWhatsApp(event)">
         <div class="field">
-          <label>সার্ভিস / অপারেটর</label>
+          <label>সার্ভিস / API</label>
           <input type="text" id="serviceInput" readonly />
         </div>
         <div class="field">
-          <label>মোবাইল / অ্যাকাউন্ট নম্বর</label>
-          <input type="text" id="accountInput" placeholder="01XXXXXXXXX" required />
+          <label>মোবাইল নম্বর বা ওয়েবসাইট/অ্যাপ তথ্য</label>
+          <input type="text" id="accountInput" placeholder="01749801192 বা আপনার সাইটের নাম" required />
         </div>
         <div class="field">
-          <label>পরিমাণ বা প্যাক</label>
-          <input type="text" id="pkgInput" placeholder="যেমন: ১০০ টাকা অথবা ৩০ জিবি প্যাক" required />
+          <label>পরিমাণ, প্যাক বা API প্রয়োজন</label>
+          <input type="text" id="pkgInput" placeholder="যেমন: ১০০ টাকা অথবা BD & Malaysia API" required />
         </div>
         <div class="modal-actions">
           <button type="button" class="btn-cancel" onclick="closeOrder()">বাতিল</button>
@@ -848,7 +946,7 @@
   </div>
 
   <script>
-    const WHATSAPP_NUMBER = "8801700000000"; // আপনার WhatsApp নম্বর এখানে দিন
+    const WHATSAPP_NUMBER = "601141443985"; // আপনার WhatsApp নম্বর এখানে দিন
 
     function toggleMenu() {
       document.getElementById("mobileDrawer").classList.toggle("open");
@@ -856,7 +954,7 @@
 
     function openOrder(serviceName) {
       document.getElementById("serviceInput").value = serviceName;
-      document.getElementById("modalTitle").textContent = serviceName + " — অর্ডার";
+      document.getElementById("modalTitle").textContent = serviceName + " — রিকোয়েস্ট";
       document.getElementById("orderModal").classList.add("active");
     }
 
@@ -871,10 +969,10 @@
       const pkg = document.getElementById("pkgInput").value;
 
       const text =
-        `FLEXILOAD.BD নতুন অর্ডার%0A` +
-        `সার্ভিস: ${service}%0A` +
-        `নম্বর: ${account}%0A` +
-        `পরিমাণ/প্যাক: ${pkg}`;
+        `FLEXILOAD.BD নতুন রিকোয়েস্ট%0A` +
+        `সার্ভিস/API: ${service}%0A` +
+        `নম্বর/তথ্য: ${account}%0A` +
+        `বিস্তারিত: ${pkg}`;
 
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
       closeOrder();
